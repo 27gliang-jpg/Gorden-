@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gorden - The Awesome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E40AF',
+                        secondary: '#F97316',
+                        dark: '#1E293B',
+                        light: '#F8FAFC'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-10px);
+            }
+            .bg-gradient {
+                background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-dark">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-md z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary">GORDEN</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-primary transition-colors">About</a>
+                <a href="#cod" class="hover:text-primary transition-colors">COD</a>
+                <a href="#badminton" class="hover:text-primary transition-colors">Badminton</a>
+                <a href="#gallery" class="hover:text-primary transition-colors">Gallery</a>
+            </div>
+            <button class="md:hidden text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient text-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 text-shadow">
+                    I'm <span class="text-yellow-300">Gorden</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    Handsome. Skilled. Unstoppable.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#about" class="bg-white text-primary px-6 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors">
+                        Learn More
+                    </a>
+                    <a href="#gallery" class="bg-transparent border-2 border-white px-6 py-3 rounded-full font-bold hover:bg-white/10 transition-colors">
+                        See Proof
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
+                    <img src="https://picsum.photos/seed/gorden1/400/400" alt="Gorden looking handsome" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end">
+                        <p class="text-white p-4 text-center w-full font-medium">The handsome legend himself</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Just How <span class="text-primary">Handsome</span> Am I?</h2>
+            
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <p class="text-lg mb-6">
+                    They say beauty is in the eye of the beholder, but in my case, it's pretty unanimous. 
+                    I'm Gorden - a man of many talents, but let's be honest, my good looks tend to get all the initial attention.
+                </p>
+                <p class="text-lg">
+                    Beyond the handsome exterior, you'll find a COD master and a badminton ace. 
+                    But let's not rush past the obvious - I've got that "stop and stare" quality that turns heads wherever I go.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card-hover">
+                    <div class="text-4xl text-primary mb-4 text-center">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Irresistible Charm</h3>
+                    <p class="text-center">People can't help but be drawn to my magnetic personality and striking features.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card-hover">
+                    <div class="text-4xl text-primary mb-4 text-center">
+                        <i class="fa fa-gamepad"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">COD Master</h3>
+                    <p class="text-center">My gaming skills are as impressive as my looks - a force to be reckoned with in every match.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md card-hover">
+                    <div class="text-4xl text-primary mb-4 text-center">
+                        <i class="fa fa-table-tennis"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Badminton Pro</h3>
+                    <p class="text-center">Grace, power, and precision on the court - and yes, I look good doing it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COD Section -->
+    <section id="cod" class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://picsum.photos/seed/cod/600/400" alt="Call of Duty gameplay" class="w-full h-auto rounded-xl shadow-lg">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">COD <span class="text-secondary">Legend</span></h2>
+                    <p class="text-lg mb-4">
+                        When it comes to Call of Duty, I'm not just good - I'm legendary. My K/D ratio speaks for itself, 
+                        and I've got the skills to carry any team to victory.
+                    </p>
+                    <p class="text-lg mb-6">
+                        Whether it's quickscoping, clutch plays, or strategic domination, I excel at every aspect of the game. 
+                        Opponents fear me, teammates love me.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-3xl font-bold text-primary">2.8</p>
+                            <p>Average K/D Ratio</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-3xl font-bold text-primary">78%</p>
+                            <p>Win Rate</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-3xl font-bold text-primary">124</p>
+                            <p>Total Wins</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-3xl font-bold text-primary">56</p>
+                            <p>Clutch Plays</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="inline-block bg-secondary text-white px-6 py-3 rounded-full font-bold hover:bg-secondary/90 transition-colors">
+                        Challenge Me <i class="fa fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Badminton Section -->
+    <section id="badminton" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://picsum.photos/seed/badminton/600/400" alt="Playing badminton" class="w-full h-auto rounded-xl shadow-lg">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Badminton <span class="text-primary">Sensation</span></h2>
+                    <p class="text-lg mb-4">
+                        On the badminton court, I'm a force of nature. My speed, agility, and precision make me a tough opponent for anyone.
+                    </p>
+                    <p class="text-lg mb-6">
+                        They say I move like the wind and hit like thunder. And let's be clear - I look absolutely amazing while doing it. 
+                        My powerful smashes and elegant footwork have earned me quite the reputation.
+                    </p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fa fa-check-circle text-green-500 mr-2"></i>
+                            <span>Regional champion - 2023</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-check-circle text-green-500 mr-2"></i>
+                            <span>Undefeated in local league - 18 matches</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-check-circle text-green-500 mr-2"></i>
+                            <span>Known for fastest smash in the district</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa fa-check-circle text-green-500 mr-2"></i>
+                            <span>Expert in both singles and doubles</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="inline-block bg-primary text-white px-6 py-3 rounded-full font-bold hover:bg-primary/90 transition-colors">
+                        Play Against Me <i class="fa fa-racket ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Proof of My <span class="text-primary">Awesomeness</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden2/500/300" alt="Gorden looking handsome" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">Just Being Handsome</h3>
+                        <p>Another day, another perfect photo</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden3/500/300" alt="Gorden playing COD" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">COD Victory Pose</h3>
+                        <p>After another dominating performance</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden4/500/300" alt="Gorden with badminton trophy" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">Champion's Moment</h3>
+                        <p>With my well-earned badminton trophy</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden5/500/300" alt="Gorden in casual setting" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">Casual Handsomeness</h3>
+                        <p>Looking good without even trying</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden6/500/300" alt="Gorden at badminton court" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">Court Ready</h3>
+                        <p>Preparing for another victory</p>
+                    </div>
+                </div>
+                
+                <div class="rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://picsum.photos/seed/gorden7/500/300" alt="Gorden with gaming setup" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <h3 class="font-bold text-lg">Gaming Command Center</h3>
+                        <p>Where the magic (and victories) happen</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">GORDEN</h3>
+                    <p class="opacity-70">Handsome. Skilled. Unstoppable.</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-white hover:text-primary transition-colors text-xl">
+                        <i class="fa fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-primary transition-colors text-xl">
+                        <i class="fa fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-primary transition-colors text-xl">
+                        <i class="fa fa-steam"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-primary transition-colors text-xl">
+                        <i class="fa fa-youtube-play"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <hr class="border-gray-700 my-8">
+            
+            <div class="text-center opacity-70">
+                <p>© 2023 Gorden. All rights reserved.</p>
+                <p class="mt-2">Warning: Exposure to my awesomeness may cause envy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-3');
+            } else {
+                nav.classList.add('py-3');
+                nav.classList.remove('py-2');
+            }
+        });
+        
+        // Simple animation on scroll
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.card-hover');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementPosition < windowHeight - 100) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+        
+        // Initialize card styles
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+        });
+        
+        // Run on load and scroll
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+</body>
+</html>
